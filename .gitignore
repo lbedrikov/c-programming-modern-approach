@@ -1,17 +1,17 @@
-# Игнорировать все папки с главами по умолчанию
+# Ignore all chapter directories by default
 chapter_*
 
-# Разрешить только 9-ю главу и последующие (10-29)
+# Allow only Chapter 9 and subsequent chapters (10-29)
 !chapter_9/
 !chapter_1[0-9]/
 !chapter_2[0-9]/
 
-# Внутри разрешённых глав игнорировать всё по умолчанию
+# Ignore everything inside allowed chapters by default
 chapter_9/*
 chapter_1[0-9]/*
 chapter_2[0-9]/*
 
-# Разрешить только программные проекты, заголовки и документацию
+# Allow only programming projects, headers, and documentation
 !chapter_9/project*.c
 !chapter_9/*.h
 !chapter_9/*.md
@@ -22,6 +22,6 @@ chapter_2[0-9]/*
 !chapter_2[0-9]/*.h
 !chapter_2[0-9]/*.md
 
-# Настройки VS Code
+# VS Code settings
 .vscode/*
 !.vscode/c_cpp_properties.json
